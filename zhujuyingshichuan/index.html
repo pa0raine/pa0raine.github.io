@@ -1,0 +1,874 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>竹菊影视传媒_宣传片拍摄制作_短视频广告片品牌影像</title>
+<meta name="description" content="竹菊影视传媒专注企业宣传片、短视频与广告片拍摄制作，提供创意策划、分镜脚本、拍摄执行与后期剪辑一站式品牌影像服务。">
+<meta name="keywords" content="竹菊影视传媒,宣传片拍摄制作,短视频广告片,企业宣传片,品牌影像">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --main:#1f6f6b;
+  --main-dark:#134743;
+  --accent:#e2a33c;
+  --accent-soft:#f7e3bd;
+  --ink:#1d2b2e;
+  --muted:#5b6c70;
+  --line:#dfe6e5;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(21,60,58,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,3vw,2rem)}
+h3{font-size:1.1rem}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin:0 auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:clamp(1.05rem,2.4vw,1.35rem);
+  letter-spacing:.5px;color:var(--main-dark);
+}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--main),#2f9a94);
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;cursor:pointer;color:var(--main-dark);
+}
+.site-nav ul{list-style:none;display:flex;gap:.4rem;margin:0;padding:0;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.95rem;color:var(--ink);transition:background .25s,color .25s;
+}
+.site-nav a:hover,.site-nav a:focus{background:#dcebea;color:var(--main-dark)}
+.site-nav a.active{background:var(--main);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(115deg,rgba(19,71,67,.94),rgba(24,90,86,.82) 55%,rgba(31,111,107,.55));
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  opacity:.28;z-index:-1;
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;
+  padding:clamp(2.5rem,6vw,5rem) 0;
+}
+.hero h1{font-size:clamp(1.8rem,4.6vw,2.9rem);letter-spacing:.5px}
+.hero h1 span{color:var(--accent-soft)}
+.hero p{color:#d8ecea;max-width:34rem}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem}
+.tag{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .75rem;border-radius:999px;font-size:.85rem;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.75rem 1.5rem;border-radius:999px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.98rem;
+  transition:transform .2s,background .25s,color .25s,box-shadow .25s;
+}
+.btn-primary{background:var(--accent);color:#2b1c00}
+.btn-primary:hover{background:#f0b455;transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.18)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.15)}
+.hero-card{
+  background:var(--card);color:var(--ink);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+}
+.hero-card h2{font-size:1.05rem;margin-bottom:.8rem;color:var(--main-dark)}
+.hero-figure{border-radius:12px;overflow:hidden;margin-bottom:1rem}
+.hero-figure img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.stat-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem}
+.stat{background:#f1f7f6;border-radius:10px;padding:.7rem .8rem}
+.stat strong{display:block;font-size:1.35rem;color:var(--main)}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* stats strip */
+.metrics{background:var(--card);border-bottom:1px solid var(--line)}
+.metrics-inner{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  padding:1.6rem 0;text-align:center;
+}
+.metrics-inner strong{display:block;font-size:clamp(1.4rem,3vw,1.9rem);color:var(--main)}
+.metrics-inner span{font-size:.86rem;color:var(--muted)}
+
+/* sections */
+section{padding:clamp(2.5rem,6vw,4.5rem) 0}
+.section-head{max-width:44rem;margin-bottom:2rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.18em;
+  color:var(--accent);font-weight:700;text-transform:uppercase;margin-bottom:.4rem;
+}
+.section-head p{color:var(--muted)}
+.alt{background:var(--card)}
+
+/* service grid */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bcd8d6}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column}
+.card-body h3{color:var(--main-dark)}
+.card-body p{color:var(--muted);font-size:.94rem;flex:1}
+.meta{font-size:.82rem;color:var(--muted);display:flex;gap:.7rem;flex-wrap:wrap;margin-top:.6rem}
+.card-actions{display:flex;gap:.6rem;align-items:center;margin-top:.9rem;flex-wrap:wrap}
+.icon-btn{
+  background:#eef5f4;border:1px solid var(--line);border-radius:999px;
+  padding:.32rem .8rem;font-size:.85rem;color:var(--main-dark);cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.icon-btn:hover{background:#dcebea}
+.icon-btn.liked{background:#fde6e6;border-color:#f2b5b5;color:#b32424}
+.icon-btn.saved{background:#fff2d9;border-color:#e2a33c;color:#8a5b0a}
+
+/* filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.chip{
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.4rem 1rem;font-size:.9rem;cursor:pointer;color:var(--muted);
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--main);color:var(--main-dark)}
+.chip.active{background:var(--main);color:#fff;border-color:var(--main)}
+
+/* process */
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{
+  background:var(--card);border-radius:var(--radius);padding:1.3rem;border:1px solid var(--line);
+  position:relative;
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.9rem;font-weight:800;color:#cfe3e1;line-height:1;
+  display:block;margin-bottom:.5rem;
+}
+.step h3{margin-bottom:.4rem;color:var(--main-dark)}
+.step p{color:var(--muted);font-size:.92rem;margin:0}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--main-dark);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--accent);transition:transform .25s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+.faq-a p{color:var(--muted);font-size:.94rem;margin:0}
+
+/* search */
+.search-box{display:flex;gap:.5rem;margin-bottom:1rem;flex-wrap:wrap}
+.search-box input{
+  flex:1;min-width:200px;padding:.65rem 1rem;border-radius:10px;
+  border:1px solid var(--line);font-size:.95rem;background:var(--card);color:var(--ink);
+}
+.search-box input:focus{border-color:var(--main);outline:none}
+.search-tip{font-size:.85rem;color:var(--muted);margin-bottom:1rem;min-height:1.2em}
+
+/* case list */
+.case-list{display:grid;gap:1.4rem;grid-template-columns:repeat(3,1fr)}
+.case-hidden{display:none}
+
+/* newsletter */
+.cta{
+  background:linear-gradient(120deg,var(--main-dark),var(--main));
+  color:#fff;border-radius:18px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#cfe9e6;margin-bottom:0}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1;min-width:170px;padding:.75rem 1rem;border-radius:999px;border:0;
+  font-size:.95rem;color:var(--ink);
+}
+.cta-form .btn{border:0}
+.form-msg{font-size:.86rem;color:var(--accent-soft);margin-top:.6rem;min-height:1.2em}
+
+/* footer */
+.site-footer{background:#12302e;color:#c7dedb;padding:3rem 0 1.5rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer p{font-size:.92rem;color:#a9c6c3}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.92rem}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a:hover{color:var(--accent)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;
+  font-size:.83rem;color:#8fb0ad;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--main);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(0,0,0,.2);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--main-dark)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#12302e;color:#fff;padding:.6rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:70;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .case-list{grid-template-columns:repeat(2,1fr)}
+  .process{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .site-nav{position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);display:none;padding:.6rem 4vw 1rem}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:.2rem}
+  .site-nav a{padding:.6rem .8rem;border-radius:8px}
+  .metrics-inner{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.grid-2,.case-list,.process{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero p{font-size:.96rem}
+  section{padding:2.2rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="竹菊影视传媒首页">
+      <span class="logo-mark" aria-hidden="true">竹</span>
+      竹菊影视传媒
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#services">影像服务</a></li>
+        <li><a href="#cases">作品案例</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <span class="tag" style="background:rgba(226,163,60,.22);border-color:rgba(226,163,60,.5)">品牌影像创作 · 全案制作</span>
+        <h1 id="heroTitle">竹菊影视传媒<span>，让品牌故事被看见</span></h1>
+        <p>从一句广告语到一部成片，竹菊影视传媒以导演思维、专业影视设备与成熟制作流程，为企业、文旅与消费品牌提供宣传片拍摄制作、短视频广告片与品牌影像全案服务。我们相信每一帧都应当承载信息，也应当打动人心。</p>
+        <div class="tag-row">
+          <span class="tag">企业宣传片</span>
+          <span class="tag">短视频广告片</span>
+          <span class="tag">品牌形象片</span>
+          <span class="tag">活动纪实</span>
+          <span class="tag">产品视觉</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#contact">预约创意沟通</a>
+          <a class="btn btn-ghost" href="#cases">查看作品案例</a>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <h2>近期制作动态</h2>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=800&q=70" alt="竹菊影视传媒摄制组在片场使用稳定器与监视器进行宣传片拍摄" loading="lazy">
+        </figure>
+        <div class="stat-grid">
+          <div class="stat"><strong>12 年</strong><span>影视制作经验</span></div>
+          <div class="stat"><strong>680+</strong><span>交付成片数量</span></div>
+          <div class="stat"><strong>46</strong><span>合作品牌客户</span></div>
+          <div class="stat"><strong>48h</strong><span>创意方案初稿</span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <div class="metrics" aria-label="竹菊影视传媒关键数据">
+    <div class="container metrics-inner">
+      <div><strong>4K / 6K</strong><span>电影级拍摄规格</span></div>
+      <div><strong>90%</strong><span>客户二次合作率</span></div>
+      <div><strong>30+</strong><span>常驻签约导演与摄影</span></div>
+      <div><strong>7×12h</strong><span>项目响应服务</span></div>
+    </div>
+  </div>
+
+  <section id="services" class="alt" aria-labelledby="svcTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Services</span>
+        <h2 id="svcTitle">竹菊影视传媒的核心影像服务</h2>
+        <p>我们不是流水线式的素材堆砌，而是围绕品牌目标倒推内容结构：先想清楚要说什么，再决定怎么拍、拍多久、用什么语言说出来。以下服务均可单独采购，也支持组合成完整年度影像方案。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=700&q=70" alt="企业宣传片拍摄现场，摄影机与灯光组配合布置场景" loading="lazy">
+          <div class="card-body">
+            <h3>企业宣传片拍摄制作</h3>
+            <p>面向招商、展会、官网与年度汇报场景，输出 3 至 8 分钟品牌形象片。包含企业调研、故事线设计、分镜脚本、实景拍摄与包装调色，兼顾信息密度与观看节奏。</p>
+            <div class="meta"><span>周期 20-35 天</span><span>4K 成片</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="86">👍 86</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1594908900066-3f47337549d8?auto=format&fit=crop&w=700&q=70" alt="竖屏短视频广告片拍摄，演员在补光灯前完成产品展示镜头" loading="lazy">
+          <div class="card-body">
+            <h3>短视频广告片</h3>
+            <p>针对信息流、社交平台与电商详情页，制作 15 秒至 90 秒高转化短片。竹菊影视传媒以强钩子开头、清晰卖点排序和适配竖屏的构图，帮助品牌在数秒内建立记忆点。</p>
+            <div class="meta"><span>周期 7-15 天</span><span>9:16 / 1:1</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="124">👍 124</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=70" alt="创作者在剪辑台前进行后期剪辑与色彩校正" loading="lazy">
+          <div class="card-body">
+            <h3>后期剪辑与视觉包装</h3>
+            <p>提供素材整理、粗剪精剪、调色、字幕与动态图形包装服务。无论是第三方拍摄的原始素材，还是既有内容的重构焕新，都以统一视觉语言完成品牌化呈现。</p>
+            <div class="meta"><span>周期 5-12 天</span><span>含多版本输出</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="57">👍 57</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=700&q=70" alt="活动现场纪实拍摄，舞台灯光与观众氛围被镜头记录" loading="lazy">
+          <div class="card-body">
+            <h3>活动与发布会纪实</h3>
+            <p>展会、年会、新品发布与开业典礼的现场纪录。多机位同步拍摄，当日快速出片用于传播，同步积累高质量素材库，供后续品牌内容长期复用。</p>
+            <div class="meta"><span>当日快剪</span><span>多机位</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="73">👍 73</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=700&q=70" alt="产品摄影棚内使用柔光箱拍摄产品视觉素材" loading="lazy">
+          <div class="card-body">
+            <h3>产品视觉与电商内容</h3>
+            <p>从静物到场景化演绎，覆盖产品主图视频、开箱体验与功能演示。灯光方案与镜头语言围绕材质质感设计，让产品在屏幕里呈现应有的分量。</p>
+            <div class="meta"><span>棚拍 / 外景</span><span>可批量生产</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="41">👍 41</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70" alt="导演与制片人在监看屏幕前讨论品牌创意片中的人物故事线" loading="lazy">
+          <div class="card-body">
+            <h3>品牌人物故事片</h3>
+            <p>以真实人物为线索，讲述创业者、工匠、用户与品牌之间的情感联结。相比说明式的介绍，故事片更容易被观众记住，也更容易在社群传播中形成自发讨论。</p>
+            <div class="meta"><span>访谈 + 纪实</span><span>情感叙事</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="68">👍 68</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases" aria-labelledby="caseTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Works</span>
+        <h2 id="caseTitle">竹菊影视传媒近期作品案例</h2>
+        <p>每一个项目都从具体问题出发。以下案例按行业归类，可使用下方检索框快速定位与你业务相近的类型。</p>
+      </div>
+
+      <div class="search-box">
+        <input type="search" id="caseSearch" placeholder="搜索案例，例如：文旅、食品、招商、人物" aria-label="搜索作品案例">
+        <button class="icon-btn" type="button" id="clearSearch">清空</button>
+      </div>
+      <div class="filter-bar" id="filterBar">
+        <button class="chip active" type="button" data-filter="all">全部</button>
+        <button class="chip" type="button" data-filter="文旅">文旅</button>
+        <button class="chip" type="button" data-filter="消费">消费</button>
+        <button class="chip" type="button" data-filter="科技">科技</button>
+        <button class="chip" type="button" data-filter="人物">人物</button>
+      </div>
+      <div class="search-tip" id="searchTip" role="status" aria-live="polite"></div>
+
+      <div class="case-list" id="caseList">
+        <article class="card case-item" data-cat="文旅">
+          <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=700&q=70" alt="文旅景区品牌宣传片拍摄，云雾山峦与步道构成画面主体" loading="lazy">
+          <div class="card-body">
+            <h3>山岳景区春季品牌宣传片</h3>
+            <p>以“四季之间，总有理由再来一次”为主线，用航拍建立空间秩序、用人物行进串联情绪，最终形成 5 分钟形象片与 6 条短视频素材包。</p>
+            <div class="meta"><span>类别：文旅</span><span>成片 5′20″</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="112">👍 112</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="#cases">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card case-item" data-cat="消费">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=70" alt="食品品牌广告片拍摄，咖啡与糕点摆放在自然光桌面" loading="lazy">
+          <div class="card-body">
+            <h3>精品咖啡品牌广告片</h3>
+            <p>围绕“一杯咖啡的时间成本”做卖点排序，用微距镜头表现豆子与蒸汽，配合竖屏剪辑节奏，投放后完播率明显优于同品类素材。</p>
+            <div class="meta"><span>类别：消费</span><span>成片 45″</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="95">👍 95</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="#cases">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card case-item" data-cat="科技">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=70" alt="科技企业宣传片拍摄，电路板与实验室场景用于呈现研发实力" loading="lazy">
+          <div class="card-body">
+            <h3>智能硬件企业招商宣传片</h3>
+            <p>用实验室、产线与团队三段结构建立可信度，字幕与数据动效控制信息密度，为招商路演与展会循环播放提供了稳定版本。</p>
+            <div class="meta"><span>类别：科技</span><span>成片 4′10″</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="77">👍 77</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="#cases">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card case-item" data-cat="人物">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="品牌人物故事片采访现场，团队围坐交流创作细节" loading="lazy">
+          <div class="card-body">
+            <h3>手作工坊主理人人物故事片</h3>
+            <p>以掌纹、木屑与工具声作为开场，用自然访谈代替脚本台词。成片上线后成为品牌社群里被反复引用的核心内容。</p>
+            <div class="meta"><span>类别：人物</span><span>成片 6′30″</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="134">👍 134</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="#cases">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card case-item" data-cat="文旅">
+          <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=700&q=70" alt="城市文旅宣传片拍摄，黄昏时分的街区与行人剪影" loading="lazy">
+          <div class="card-body">
+            <h3>城市周末短途主题短片</h3>
+            <p>把目的地拆成“早市—下午—夜晚”三个时段，用当地人的日常视角替代景点清单，让观众产生可以直接安排的出行想象。</p>
+            <div class="meta"><span>类别：文旅</span><span>成片 2′40″</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="88">👍 88</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="#cases">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card case-item" data-cat="消费">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=700&q=70" alt="零售品牌短片拍摄，门店橱窗与顾客动线成为画面内容" loading="lazy">
+          <div class="card-body">
+            <h3>连锁零售品牌年度视觉短片</h3>
+            <p>以“每次进店都是一次相遇”为切口，同一套拍摄规范覆盖多城市的门店，形成可持续更新的系列短片资产。</p>
+            <div class="meta"><span>类别：消费</span><span>系列 8 条</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-count="63">👍 63</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-link="#cases">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" class="alt" aria-labelledby="procTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Process</span>
+        <h2 id="procTitle">四个阶段，把创意稳定落地</h2>
+        <p>竹菊影视传媒的标准流程强调“先对齐、再拍摄、少返工”。每个阶段都有明确交付物，方便品牌方在内部汇报时同步进度。</p>
+      </div>
+      <div class="process">
+        <div class="step">
+          <h3>调研与创意定位</h3>
+          <p>与品牌方确认传播目标、受众与投放场景，梳理可用资源与限制条件，输出一页创意方向说明，避免后期理解偏差。</p>
+        </div>
+        <div class="step">
+          <h3>脚本与分镜设计</h3>
+          <p>确定叙事结构与旁白节奏，配合分镜草图明确镜头景别、运动方式与场景需求，同步给出拍摄排期与人员清单。</p>
+        </div>
+        <div class="step">
+          <h3>拍摄执行与现场管理</h3>
+          <p>导演、摄影、灯光与制片各司其职，现场监看确认画面，重要镜头保留多版本素材，必要时补拍确保安全。</p>
+        </div>
+        <div class="step">
+          <h3>后期制作与多版本交付</h3>
+          <p>粗剪确认后再进入精剪、调色、音乐与包装。最终交付横竖屏多版本文件与素材归档，方便品牌二次使用。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="grid grid-2" style="align-items:center">
+        <div>
+          <span class="eyebrow" style="color:var(--accent);font-weight:700;letter-spacing:.18em;font-size:.82rem">About</span>
+          <h2 id="aboutTitle">关于竹菊影视传媒</h2>
+          <p>竹菊影视传媒成立于品牌内容需求快速增长的阶段，由长期从事广告导演、纪录片摄影与剪辑工作的成员共同组建。团队名称取自“竹之节、菊之静”，我们希望作品既有结构上的克制，也有情绪上的留白。</p>
+          <p>在过去的合作中，我们为制造企业、文旅目的地、连锁零售与消费品牌完成了从几十秒短视频到数分钟形象片的多类型项目。相比单纯的设备与时长，我们更关注合作中三件事：需求是否被听清、创意是否可执行、交付是否可复用。</p>
+          <p>公司内部分为创意组、摄制组与后期组，常驻签约导演与摄影师三十余人，能够同时承接多个异地项目。每到旺季，制片组会提前锁定场地与人员，把不确定性尽量留在前期解决。</p>
+        </div>
+        <figure style="margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)">
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800&q=70" alt="竹菊影视传媒团队在会议室讨论宣传片创意方案与分镜" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问题解答</h2>
+        <p>以下问题来自品牌方在沟通中最常被问及的内容，点击标题即可展开查看。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">宣传片拍摄制作的常规周期是多久？</button>
+          <div class="faq-a"><p>一般企业宣传片从确认创意到最终交付需要 20 至 35 天，其中前期策划与脚本约占一周，拍摄 1 至 3 天，后期剪辑与修改约 10 至 15 天。若项目涉及异地取景或多场馆拍摄，排期会相应顺延，竹菊影视传媒会在启动前给出明确的阶段时间表。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">短视频广告片能否同时输出横屏与竖屏版本？</button>
+          <div class="faq-a"><p>可以。前期分镜阶段我们会为不同画幅预留构图余量，成片后提供 16:9、9:16 与 1:1 三种规格，并按平台时长要求分别剪辑，避免直接裁切造成的画面信息缺失。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">拍摄前需要品牌方准备哪些配合工作？</button>
+          <div class="faq-a"><p>主要包括场地协调、出镜人员确认、可用产品样品、必要的审批事项以及基础品牌资料。竹菊影视传媒会提供拍摄筹备清单与现场执行说明，帮助对接人在内部快速完成协调。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">成片交付后还能修改吗？</button>
+          <div class="faq-a"><p>粗剪与精剪阶段各保留一轮结构性修改，定版后提供两轮细节调整，涵盖字幕、数据、包装与音乐等。超出范围的重大变更会事先沟通工作量与时间安排，确保双方预期一致。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">长期合作是否有年度影像服务方案？</button>
+          <div class="faq-a"><p>有。针对需要持续输出品牌内容的客户，我们提供年度内容规划，按季度安排拍摄档期，统一视觉规范与素材命名，减少重复沟通成本，同时形成可长期积累的品牌影像资产。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">聊聊你的下一个品牌故事</h2>
+          <p>无论是 30 秒的产品短片，还是一部需要精心打磨的形象片，留下联系方式与项目大致需求，竹菊影视传媒会在一个工作日内回复初步思路与合作方式。</p>
+        </div>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <input type="text" id="contactName" placeholder="您的称呼或品牌名称" aria-label="您的称呼或品牌名称">
+          <input type="email" id="contactEmail" placeholder="联系邮箱" aria-label="联系邮箱">
+          <button class="btn btn-primary" type="submit">提交咨询</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>竹菊影视传媒</h3>
+        <p>品牌影像全案制作机构，专注企业宣传片拍摄制作、短视频广告片与品牌人物故事片，为品牌提供从创意到交付的一站式服务。</p>
+      </div>
+      <div>
+        <h3>影像服务</h3>
+        <ul>
+          <li><a href="#services">企业宣传片</a></li>
+          <li><a href="#services">短视频广告片</a></li>
+          <li><a href="#services">后期剪辑包装</a></li>
+          <li><a href="#services">活动纪实拍摄</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解我们</h3>
+        <ul>
+          <li><a href="#cases">作品案例</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>商务邮箱：hello@zhujufilm.cn</li>
+          <li>制作咨询：400-000-0000</li>
+          <li>工作时间：周一至周六 09:00-19:00</li>
+          <li><a href="#contact">提交项目需求</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 竹菊影视传媒 · 保留所有权利</span>
+      <span>企业宣传片拍摄制作 · 短视频广告片 · 品牌影像服务</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && siteNav.classList.contains('open')){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 点赞与收藏 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var liked = likeBtn.classList.toggle('liked');
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10);
+      likeBtn.textContent = liked ? '❤ ' + (base + 1) : '👍 ' + base;
+      showToast(liked ? '已为这部作品点赞' : '已取消点赞');
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏该作品' : '已取消收藏');
+    }
+    var copyBtn = e.target.closest('.copy-btn');
+    if(copyBtn){
+      var link = location.href.split('#')[0] + copyBtn.getAttribute('data-link');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){ showToast('作品链接已复制'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = link; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); showToast('作品链接已复制'); }catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    }
+  });
+
+  /* 案例筛选 + 搜索 */
+  var list = document.getElementById('caseList');
+  var items = Array.prototype.slice.call(list.querySelectorAll('.case-item'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#filterBar .chip'));
+  var searchInput = document.getElementById('caseSearch');
+  var searchTip = document.getElementById('searchTip');
+  var clearSearch = document.getElementById('clearSearch');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var cat = item.getAttribute('data-cat');
+      var text = item.textContent.toLowerCase();
+      var okCat = (currentFilter === 'all') || (cat === currentFilter);
+      var okKw = (!kw) || text.indexOf(kw) !== -1;
+      var show = okCat && okKw;
+      item.classList.toggle('case-hidden', !show);
+      if(show){ visible++; }
+    });
+    if(kw || currentFilter !== 'all'){
+      searchTip.textContent = '当前显示 ' + visible + ' 个案例' + (kw ? '，关键词：“' + searchInput.value.trim() + '”' : '');
+    } else {
+      searchTip.textContent = '';
+    }
+    if(visible === 0){
+      searchTip.textContent = '未找到匹配的案例，可尝试“文旅”“消费”“科技”“人物”等关键词。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  clearSearch.addEventListener('click', function(){
+    searchInput.value = '';
+    currentFilter = 'all';
+    chips.forEach(function(c){ c.classList.remove('active'); });
+    chips[0].classList.add('active');
+    applyFilter();
+    searchInput.focus();
+  });
+
+  /* FAQ 展开折叠 */
+  var faqs = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqs.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 咨询表单 */
+  var form = document.getElementById('ctaForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('contactName').value.trim();
+    var email = document.getElementById('contactEmail').value.trim();
+    var emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if(!name){
+      formMsg.textContent = '请填写您的称呼或品牌名称。';
+      return;
+    }
+    if(!emailOk){
+      formMsg.textContent = '请填写有效的联系邮箱，方便我们回复方案。';
+      return;
+    }
+    formMsg.textContent = '已收到咨询，竹菊影视传媒会在一个工作日内与您联系。';
+    form.reset();
+    showToast('咨询信息提交成功');
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function highlight(){
+    var pos = window.scrollY + 120;
+    var idx = -1;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos){ idx = i; }
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === idx);
+    });
+  }
+  window.addEventListener('scroll', highlight);
+  highlight();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "竹菊影视传媒",
+  "alternateName": "竹菊影视传媒品牌影像全案制作机构",
+  "url": "https://www.zhujufilm.cn/",
+  "description": "竹菊影视传媒专注企业宣传片、短视频与广告片拍摄制作，提供创意策划、分镜脚本、拍摄执行与后期剪辑一站式品牌影像服务。",
+  "email": "hello@zhujufilm.cn",
+  "telephone": "400-000-0000",
+  "foundingDate": "2014",
+  "areaServed": "中国",
+  "knowsAbout": ["企业宣传片", "短视频广告片", "品牌形象片", "后期剪辑与视觉包装", "品牌人物故事片"],
+  "makesOffer": [
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "企业宣传片拍摄制作"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "短视频广告片制作"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "后期剪辑与视觉包装"}}
+  ]
+}
+</script>
+</body>
+</html>
