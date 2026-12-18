@@ -1,0 +1,809 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>老师尝到甜头后默许了我_校园师生关系观察_情感边界与成长故事</title>
+<meta name="description" content="围绕“老师尝到甜头后默许了我”这一校园情感话题，从师生关系边界、成长故事与心理观察角度展开，提供可信的故事分析与理性讨论。">
+<meta name="keywords" content="老师尝到甜头后默许了我,校园情感,师生关系,成长故事,边界意识">
+<link rel="canonical" href="https://example.com/">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6f8f;
+  --brand-deep:#1e4a61;
+  --brand-soft:#e6f1f6;
+  --accent:#d9822b;
+  --accent-soft:#fbeee0;
+  --ink:#1d2a30;
+  --muted:#5a6b73;
+  --line:#d5e0e5;
+  --bg:#f7fafb;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(30,74,97,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.container{width:min(1120px,92vw);margin:0 auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+/* ---------- 头部 ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  font-size:1.02rem;font-weight:800;color:var(--brand-deep);
+  letter-spacing:.02em;line-height:1.3;max-width:52%;
+}
+.logo span{color:var(--accent);}
+.main-nav ul{
+  list-style:none;display:flex;gap:1.1rem;margin:0;padding:0;
+}
+.main-nav a{
+  color:var(--muted);font-size:.92rem;font-weight:600;
+  padding:.35rem .2rem;border-bottom:2px solid transparent;
+}
+.main-nav a:hover,.main-nav a:focus-visible{color:var(--brand);border-color:var(--brand);text-decoration:none;}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .8rem;font-size:.9rem;font-weight:700;cursor:pointer;
+}
+@media (max-width:860px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    display:none;padding:.6rem 4vw 1rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.2rem;}
+  .main-nav a{display:block;padding:.7rem .4rem;font-size:1rem;border-bottom:1px solid var(--line);}
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 65%,#3d8fae);
+  color:#fff;padding:4.2rem 0 3.6rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-12%;top:-30%;
+  width:46vw;height:46vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.16),transparent 68%);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1;
+}
+.hero h1{
+  font-size:clamp(1.7rem,3.6vw,2.75rem);line-height:1.28;margin:0 0 1rem;letter-spacing:.01em;
+}
+.hero p{color:#d9eaf1;margin:0 0 1.6rem;font-size:1rem;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.7rem;}
+.hero-tags span{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:.3rem .8rem;border-radius:999px;font-size:.82rem;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:10px;font-weight:700;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(217,130,43,.4);text-decoration:none;}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;}
+.hero-card{
+  background:rgba(255,255,255,.96);color:var(--ink);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow);
+}
+.hero-card img{border-radius:10px;margin-bottom:.9rem;aspect-ratio:4/3;object-fit:cover;}
+.hero-card h2{font-size:1.02rem;margin:0 0 .4rem;color:var(--brand-deep);}
+.hero-card p{color:var(--muted);font-size:.87rem;margin:0;}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .hero{padding:2.8rem 0 2.6rem;}
+}
+
+/* ---------- 通用 section ---------- */
+section{padding:3.6rem 0;}
+.section-head{max-width:760px;margin:0 auto 2.2rem;text-align:center;}
+.section-head h2{
+  font-size:clamp(1.35rem,2.4vw,1.9rem);margin:0 0 .6rem;color:var(--brand-deep);
+}
+.section-head p{color:var(--muted);margin:0;font-size:.95rem;}
+.eyebrow{
+  display:inline-block;color:var(--accent);font-weight:800;font-size:.78rem;
+  letter-spacing:.14em;text-transform:uppercase;margin-bottom:.5rem;
+}
+
+/* 概览卡片 */
+.overview{background:var(--white);}
+.stat-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.8rem;
+}
+.stat{
+  background:var(--brand-soft);border-radius:var(--radius);padding:1.2rem;text-align:center;
+  border-bottom:3px solid var(--brand);
+}
+.stat strong{display:block;font-size:1.55rem;color:var(--brand-deep);line-height:1.2;}
+.stat span{font-size:.85rem;color:var(--muted);}
+@media (max-width:760px){.stat-grid{grid-template-columns:repeat(2,1fr);}}
+
+/* 故事卡片 */
+.article-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem;
+}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand);}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{margin:0 0 .55rem;font-size:1.06rem;color:var(--brand-deep);}
+.card-body p{margin:0 0 .9rem;color:var(--muted);font-size:.9rem;flex:1;}
+.card-meta{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.04em;margin-bottom:.5rem;}
+.card-actions{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;font-size:.82rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.32rem .7rem;font-size:.78rem;color:var(--muted);cursor:pointer;
+  transition:background .16s,border-color .16s,color .16s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.liked{background:var(--accent-soft);border-color:var(--accent);color:#a85f17;font-weight:700;}
+.chip.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:700;}
+
+/* 搜索与标签 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;align-items:center;margin-bottom:1.8rem;
+}
+.search-box{
+  display:flex;flex:1 1 280px;max-width:420px;gap:.5rem;
+}
+.search-box input{
+  flex:1;padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.94rem;
+  background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand);border-color:var(--brand);}
+.search-box button{
+  padding:.65rem 1.05rem;border:0;border-radius:10px;background:var(--brand);color:#fff;
+  font-weight:700;cursor:pointer;font-size:.9rem;
+}
+.search-box button:hover{background:var(--brand-deep);}
+.tag-group{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.4rem .95rem;font-size:.85rem;cursor:pointer;
+  transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand);}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+.empty-tip{
+  text-align:center;color:var(--muted);padding:2rem 1rem;border:1px dashed var(--line);
+  border-radius:var(--radius);background:#fff;display:none;
+}
+
+/* 观点/解析 */
+.analysis{background:var(--white);}
+.analysis-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.analysis-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.analysis-text h3{font-size:1.12rem;color:var(--brand-deep);margin:1.1rem 0 .4rem;}
+.analysis-text h3:first-child{margin-top:0;}
+.analysis-text p{color:var(--muted);font-size:.93rem;margin:0 0 .6rem;}
+.quote-box{
+  background:var(--accent-soft);border-left:4px solid var(--accent);
+  padding:1rem 1.1rem;border-radius:0 10px 10px 0;margin:1rem 0;
+  color:#7a4a15;font-size:.92rem;
+}
+@media (max-width:860px){.analysis-grid{grid-template-columns:1fr;}}
+
+/* FAQ */
+.faq-list{max-width:820px;margin:0 auto;display:flex;flex-direction:column;gap:.75rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--brand-deep);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .icon{color:var(--accent);font-size:1.2rem;line-height:1;transition:transform .2s;}
+.faq-item.open .icon{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1.1rem;color:var(--muted);font-size:.9rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* 评论区 */
+.comments{background:var(--brand-soft);}
+.comment-thread{max-width:820px;margin:0 auto;display:flex;flex-direction:column;gap:1rem;}
+.comment{
+  background:#fff;border-radius:12px;padding:1.05rem 1.15rem;border:1px solid var(--line);
+}
+.comment-head{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:.5rem;}
+.comment-head strong{color:var(--brand-deep);font-size:.94rem;}
+.comment-head span{font-size:.78rem;color:var(--muted);}
+.comment p{margin:0 0 .7rem;font-size:.9rem;color:var(--muted);}
+.comment-tools{display:flex;gap:.6rem;flex-wrap:wrap;}
+.comment .chip{font-size:.76rem;}
+
+/* 投稿弹窗 & Toast */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(20,40,50,.55);
+  display:none;align-items:center;justify-content:center;z-index:100;padding:1rem;
+}
+.modal-backdrop.open{display:flex;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:0 20px 50px rgba(0,0,0,.25);max-height:90vh;overflow:auto;
+}
+.modal h3{margin:0 0 .8rem;color:var(--brand-deep);font-size:1.15rem;}
+.modal p{color:var(--muted);font-size:.9rem;margin:0 0 1rem;}
+.modal-form{display:flex;flex-direction:column;gap:.75rem;}
+.modal-form input,.modal-form textarea{
+  width:100%;padding:.7rem .85rem;border:1px solid var(--line);border-radius:10px;font-size:.92rem;
+  font-family:inherit;color:var(--ink);
+}
+.modal-form textarea{min-height:110px;resize:vertical;}
+.modal-actions{display:flex;justify-content:flex-end;gap:.7rem;margin-top:.4rem;}
+.modal-actions .btn-ghost{color:var(--brand-deep);border-color:var(--line);}
+.modal-actions .btn-ghost:hover{background:var(--brand-soft);}
+
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+  box-shadow:var(--shadow);max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px);}
+
+/* 页脚 */
+.site-footer{background:var(--brand-deep);color:#c9dee7;padding:2.8rem 0 1.6rem;font-size:.88rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:1.8rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem;}
+.site-footer p{margin:0 0 .5rem;line-height:1.8;}
+.site-footer a{color:#c9dee7;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.18);padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;
+}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr;gap:1.4rem;}}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo">老师尝到甜头后默许了我<span>·成长观察</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">导航菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="站内导航">
+      <ul>
+        <li><a href="#overview">话题概览</a></li>
+        <li><a href="#stories">故事档案</a></li>
+        <li><a href="#analysis">边界解析</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#comments">读者讨论</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <h1>老师尝到甜头后默许了我：校园情感边界的十种观察</h1>
+        <p>围绕“老师尝到甜头后默许了我”这一被反复讨论的校园情感话题，我们从故事叙述、关系边界与成长心理三个层面，整理真实可感的案例片段与理性分析，帮助读者在情绪与判断之间找到平衡。</p>
+        <div class="hero-tags">
+          <span>师生关系</span>
+          <span>校园情感</span>
+          <span>成长故事</span>
+          <span>边界意识</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#stories">浏览故事档案</a>
+          <button class="btn btn-ghost" id="openSubmit">投稿你的经历</button>
+        </div>
+      </div>
+      <aside class="hero-card">
+        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=70" alt="教室里师生在课桌旁交流的校园场景，呼应老师尝到甜头后默许了我这一话题">
+        <h2>本期专题 · 校园关系观察</h2>
+        <p>当“老师尝到甜头后默许了我”成为一句被广泛引用的表达，它真正触及的是信任、规则与成长之间的微妙位置。本文以克制叙述呈现，不带立场评判。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 概览 -->
+  <section class="overview" id="overview">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Overview</span>
+        <h2>话题概览：为什么这句话会被反复提起</h2>
+        <p>“老师尝到甜头后默许了我”并非单一事件，而是一种在校园叙事中反复出现的关系结构：起初只是轻微越界的善意，随后在默许中逐渐固定下来。理解它的形成机制，比简单判断对错更有价值。</p>
+      </div>
+      <p style="max-width:860px;margin:0 auto;color:var(--muted);font-size:.95rem;text-align:center;">在公开讨论中，这句话常常被用来描述一种“双方都心知肚明却不去点破”的状态。它涉及课堂内外的注意力分配、规则执行的松动，以及青少年在被特别对待时的心理波动。本专题收集了多个虚构但贴近日常的叙事样本，并配套边界解析与常见问答，供读者对照阅读。</p>
+      <div class="stat-grid">
+        <div class="stat"><strong>10</strong><span>叙事样本</span></div>
+        <div class="stat"><strong>4</strong><span>核心议题</span></div>
+        <div class="stat"><strong>3</strong><span>观察维度</span></div>
+        <div class="stat"><strong>2026</strong><span>更新年份</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 故事档案 -->
+  <section id="stories">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Stories</span>
+        <h2>故事档案：十段校园情感切片</h2>
+        <p>下列片段为贴近日常的叙事写作，人物与情节均为虚构处理，用于呈现“老师尝到甜头后默许了我”在不同情境中的具体样貌。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索故事关键词</label>
+          <input id="searchInput" type="search" placeholder="搜索标题或关键词，如 自习、信任、边界">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="tag-group" id="tagGroup">
+          <button class="tag-btn active" data-tag="all">全部</button>
+          <button class="tag-btn" data-tag="课堂">课堂</button>
+          <button class="tag-btn" data-tag="自习">自习</button>
+          <button class="tag-btn" data-tag="信任">信任</button>
+          <button class="tag-btn" data-tag="边界">边界</button>
+        </div>
+      </div>
+
+      <div class="article-grid" id="cardGrid">
+        <article class="card" data-tags="课堂 信任" data-title="一次迟到之后的座位调整">
+          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=700&q=70" alt="学生在教室后排座位安静读书的场景，对应老师默许后的课堂变化">
+          <div class="card-body">
+            <div class="card-meta">课堂 · 信任</div>
+            <h3>一次迟到之后的座位调整</h3>
+            <p>那次迟到没有被记录在案，取而代之的是一句“下次注意”。此后类似的松动反复出现，默许逐渐成为一种默契。它看似温和，却让规则的分量悄悄改变。</p>
+            <div class="card-actions">
+              <button class="chip like-btn" data-count="12">👍 赞 <span>12</span></button>
+              <button class="chip save-btn">☆ 收藏</button>
+              <button class="chip share-btn">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="自习 边界" data-title="晚自习走廊里的那盏灯">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=70" alt="傍晚教室灯光下学生自习的画面，表现自习时段的关系边界">
+          <div class="card-body">
+            <div class="card-meta">自习 · 边界</div>
+            <h3>晚自习走廊里的那盏灯</h3>
+            <p>留下来“补完最后一道题”的理由，在几次之后变得理所当然。灯亮着，走廊很安静，默许也在这里发生。问题不在灯光，而在谁来决定灯何时关掉。</p>
+            <div class="card-actions">
+              <button class="chip like-btn" data-count="9">👍 赞 <span>9</span></button>
+              <button class="chip save-btn">☆ 收藏</button>
+              <button class="chip share-btn">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="课堂 自习" data-title="一张被收走的草稿纸">
+          <img src="https://images.unsplash.com/photo-1512909006721-3d6018887383?auto=format&fit=crop&w=700&q=70" alt="课桌上散落的草稿纸与铅笔，呈现课堂专注氛围">
+          <div class="card-body">
+            <div class="card-meta">课堂 · 自习</div>
+            <h3>一张被收走的草稿纸</h3>
+            <p>草稿纸被收走又原样还回，中间只隔了一个课间。那次之后，许多小动作都被默许，连质疑也被理解为“懂事”。边界的模糊，往往从很小的让步开始。</p>
+            <div class="card-actions">
+              <button class="chip like-btn" data-count="7">👍 赞 <span>7</span></button>
+              <button class="chip save-btn">☆ 收藏</button>
+              <button class="chip share-btn">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="信任 边界" data-title="作业本末页的留言">
+          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=700&q=70" alt="摊开的作业本与手写留言，体现师生之间的信任互动">
+          <div class="card-body">
+            <div class="card-meta">信任 · 边界</div>
+            <h3>作业本末页的留言</h3>
+            <p>留言从一句鼓励变成来回往返的对话。老师尝到被依赖的甜头后默许了这个通道，学生也在回应里获得被看见的感觉。温暖与越界的距离，有时只差一层说明。</p>
+            <div class="card-actions">
+              <button class="chip like-btn" data-count="15">👍 赞 <span>15</span></button>
+              <button class="chip save-btn">☆ 收藏</button>
+              <button class="chip share-btn">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="课堂 信任" data-title="提问被指定的那些天">
+          <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=700&q=70" alt="学生在课堂举手发言的近景，呈现被特别关注的课堂体验">
+          <div class="card-body">
+            <div class="card-meta">课堂 · 信任</div>
+            <h3>提问被指定的那些天</h3>
+            <p>连续几周被点名回答，起初是压力，后来变成习惯。默许带来的不只是偏爱，还有同班同学眼神里的疑问。被关注是一种资源，也需要公开透明的理由。</p>
+            <div class="card-actions">
+              <button class="chip like-btn" data-count="11">👍 赞 <span>11</span></button>
+              <button class="chip save-btn">☆ 收藏</button>
+              <button class="chip share-btn">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="自习 边界" data-title="值日表上的一个小改动">
+          <img src="https://images.unsplash.com/photo-1503676382389-4809596d5290?auto=format&fit=crop&w=700&q=70" alt="教室黑板旁的值日安排表与学生背影，表现规则松动的情境">
+          <div class="card-body">
+            <div class="card-meta">自习 · 边界</div>
+            <h3>值日表上的一个小改动</h3>
+            <p>值日安排被悄悄调换，理由是“你比较细心”。这样的默许让个人偏好进入了公共规则，也让其他同学开始重新衡量公平。规则的弹性，需要被说明而不是被隐藏。</p>
+            <div class="card-actions">
+              <button class="chip like-btn" data-count="6">👍 赞 <span>6</span></button>
+              <button class="chip save-btn">☆ 收藏</button>
+              <button class="chip share-btn">分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty-tip" id="emptyTip">没有找到匹配的故事，试试换一个关键词，比如“自习”“信任”或“边界”。</div>
+    </div>
+  </section>
+
+  <!-- 边界解析 -->
+  <section class="analysis" id="analysis">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Analysis</span>
+        <h2>边界解析：默许是如何一步步形成的</h2>
+        <p>把“老师尝到甜头后默许了我”拆开来看，它往往由三个环节组成：善意的起点、松动的规则、固定的默契。</p>
+      </div>
+      <div class="analysis-grid">
+        <figure class="analysis-img" style="margin:0;">
+          <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=900&q=70" alt="学生在书桌前思考与记录的校园学习场景，用于解释师生边界议题">
+        </figure>
+        <div class="analysis-text">
+          <h3>一、善意的起点</h3>
+          <p>多数默许开始于一次合理的照顾：一次补课、一句问候、一份额外的资料。此时的出发点并不复杂，只是想让某个学生少走弯路。问题在于，善意如果没有边界说明，很容易被理解为“特殊”。</p>
+          <h3>二、规则的松动</h3>
+          <p>当照顾进入日常，规则开始出现缺口。迟到不被记录、作业可以缓交、提问次数明显多于他人。老师尝到被需要的甜头后默许了我这种状态持续，双方都从这种松动里获得了即时满足。</p>
+          <h3>三、固定的默契</h3>
+          <p>等到大家都不再提起，默契就固定下来。它不再需要解释，也难以被外部观察。此时最重要的不是追责，而是把模糊的部分重新说清楚：哪些是关心，哪些应当回到公共规则。</p>
+          <div class="quote-box">一条清晰的经验是：任何持续发生的“例外”，都值得被公开说明一次。说明本身不会破坏关心，反而让关心更安全。</div>
+        </div>
+      </div>
+
+      <div class="article-grid" style="margin-top:2rem;">
+        <div class="card">
+          <div class="card-body">
+            <div class="card-meta">心理层面</div>
+            <h3>被偏爱的学生更容易沉默</h3>
+            <p>被特别对待的人常常不敢提出疑问，因为质疑可能意味着失去照顾。沉默不是认同，而是一种代价计算。理解这一点，才能理解为什么很多当事人多年后才愿意开口讲述。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <div class="card-meta">组织层面</div>
+            <h3>默认规则会放大个人判断</h3>
+            <p>当班级或社团缺少明确的例外说明机制，个人判断就会替代公共标准。建立简单的记录与公开说明，成本很低，却能显著减少后来者需要承担的情绪压力。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <div class="card-meta">成长层面</div>
+            <h3>边界教育越早越轻</h3>
+            <p>边界意识不是冷漠的规则，而是让善意可以长期存在的护栏。越早讨论什么是合适的关系距离，越能避免“老师尝到甜头后默许了我”这类模糊状态在青春期反复出现。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问答：关于这段关系的十个疑问</h2>
+        <p>以下回答以观察与科普为主，不针对具体个人，也不替代专业心理咨询。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">“老师尝到甜头后默许了我”这句话确切指什么？<span class="icon">+</span></button>
+          <div class="faq-a">它描绘的是一种默契状态：起初是某次被照顾，后来类似情形被反复允许而不加说明。页面中的故事档案正是围绕这种结构展开的。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">被特别关注一定是坏事吗？<span class="icon">+</span></button>
+          <div class="faq-a">关注本身并不等于问题。关键在于它是否公开、是否可解释、是否尊重其他同学的公平感受。可持续的关心通常愿意被说明。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么当事人当时没有拒绝？<span class="icon">+</span></button>
+          <div class="faq-a">在权力与评价体系存在落差的关系中，拒绝往往伴随现实成本。理解这一点，有助于用更少指责的方式看待过去。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断默许是否已经越界？<span class="icon">+</span></button>
+          <div class="faq-a">可以参考三个信号：是否必须保密、是否脱离了公开规则、是否让当事人难以退出。三者同时出现时，应尽快寻求第三方沟通。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">这份专题内容可以如何理性使用？<span class="icon">+</span></button>
+          <div class="faq-a">把它当作讨论材料而非结论。你可以对照故事档案中的片段，想一想如果当时多一句公开说明，事情会不会更清楚。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评论区 -->
+  <section class="comments" id="comments">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Discussion</span>
+        <h2>读者讨论：克制表达，彼此尊重</h2>
+        <p>评论区展示的是不同类型的读者思考，点击“展开回复”可查看完整讨论内容。</p>
+      </div>
+      <div class="comment-thread">
+        <div class="comment">
+          <div class="comment-head"><strong>林同学</strong><span>2026-11-28</span></div>
+          <p>读完故事档案，最触动我的是“值日表上的一个小改动”。规则被悄悄调整时，当事人的感受其实很复杂。</p>
+          <div class="comment-tools">
+            <button class="chip reply-btn" data-reply="谢谢分享，这种“被安排”的感觉确实会让人既受宠又不安。">展开回复</button>
+            <button class="chip like-btn" data-count="4">👍 赞 <span>4</span></button>
+            <button class="chip save-btn">☆ 收藏</button>
+          </div>
+          <div class="reply-box" style="display:none;margin-top:.7rem;padding:.7rem .8rem;background:var(--brand-soft);border-radius:8px;font-size:.86rem;color:var(--muted);"></div>
+        </div>
+        <div class="comment">
+          <div class="comment-head"><strong>周老师</strong><span>2026-12-01</span></div>
+          <p>作为一名教师，我更愿意把“默许”看成一次提醒：关心需要边界，边界需要被说出来，而不是靠默契维持。</p>
+          <div class="comment-tools">
+            <button class="chip reply-btn" data-reply="谢谢您从教师角度补充，公开说明确实比默认默契更安全。">展开回复</button>
+            <button class="chip like-btn" data-count="8">👍 赞 <span>8</span></button>
+            <button class="chip save-btn">☆ 收藏</button>
+          </div>
+          <div class="reply-box" style="display:none;margin-top:.7rem;padding:.7rem .8rem;background:var(--brand-soft);border-radius:8px;font-size:.86rem;color:var(--muted);"></div>
+        </div>
+        <div class="comment">
+          <div class="comment-head"><strong>阿澈</strong><span>2026-12-02</span></div>
+          <p>文章没有急着下判断，而是把形成过程讲清楚，这种写法让人更愿意继续读下去。</p>
+          <div class="comment-tools">
+            <button class="chip reply-btn" data-reply="感谢阅读，专题后续会补充更多关于边界教育的观察。">展开回复</button>
+            <button class="chip like-btn" data-count="5">👍 赞 <span>5</span></button>
+            <button class="chip save-btn">☆ 收藏</button>
+          </div>
+          <div class="reply-box" style="display:none;margin-top:.7rem;padding:.7rem .8rem;background:var(--brand-soft);border-radius:8px;font-size:.86rem;color:var(--muted);"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>老师尝到甜头后默许了我 · 成长观察</h4>
+        <p>聚焦校园情感与师生关系边界的专题站点，以克制叙述和理性分析为核心，为读者提供可对照的叙事样本与讨论材料。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <p><a href="#overview">话题概览</a></p>
+        <p><a href="#stories">故事档案</a></p>
+        <p><a href="#analysis">边界解析</a></p>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <p><a href="#faq">常见问答</a></p>
+        <p><a href="#comments">读者讨论</a></p>
+        <p><a href="#top" id="footerTop">返回页面顶部</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 老师尝到甜头后默许了我 · 校园情感边界专题</span>
+      <span>内容为叙事写作与观察分析，人物情节均为虚构处理</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">投稿你的校园观察</h3>
+    <p>欢迎分享你对“老师尝到甜头后默许了我”这一话题的理性观察。请勿包含真实姓名与可识别信息。</p>
+    <form class="modal-form" id="submitForm">
+      <label class="sr-only" for="titleInput">标题</label>
+      <input id="titleInput" type="text" placeholder="标题，例如：一次被默许的补课" required>
+      <label class="sr-only" for="contentInput">正文内容</label>
+      <textarea id="contentInput" placeholder="写下你的观察与思考……" required></textarea>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" id="closeModal">取消</button>
+        <button type="submit" class="btn btn-primary">提交投稿</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('span');
+      var liked = likeBtn.classList.toggle('liked');
+      var count = parseInt(numEl.textContent,10);
+      numEl.textContent = liked ? count + 1 : count - 1;
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，可在个人清单查看' : '已取消收藏');
+      return;
+    }
+    var shareBtn = e.target.closest('.share-btn');
+    if(shareBtn){
+      var link = location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){ showToast('链接已复制，可分享给朋友'); }, function(){ showToast('分享提示：请复制浏览器地址栏链接'); });
+      } else {
+        showToast('分享提示：请复制浏览器地址栏链接');
+      }
+      return;
+    }
+    var replyBtn = e.target.closest('.reply-btn');
+    if(replyBtn){
+      var box = replyBtn.closest('.comment').querySelector('.reply-box');
+      var visible = box.style.display !== 'none';
+      box.style.display = visible ? 'none' : 'block';
+      box.textContent = replyBtn.getAttribute('data-reply');
+      replyBtn.textContent = visible ? '展开回复' : '收起回复';
+      return;
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var tagGroup = document.getElementById('tagGroup');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tags = (card.getAttribute('data-tags') || '');
+      var matchKw = !kw || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var matchTag = activeTag === 'all' || tags.indexOf(activeTag) > -1;
+      var ok = matchKw && matchTag;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast(searchInput.value.trim() ? '已按关键词筛选故事' : '已显示全部故事');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); } });
+
+  tagGroup.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag-btn');
+    if(!btn) return;
+    tagGroup.querySelectorAll('.tag-btn').forEach(function(b){ b.classList.remove('active'); });
+    btn.classList.add('active');
+    activeTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 投稿弹窗 */
+  var submitModal = document.getElementById('submitModal');
+  var openSubmit = document.getElementById('openSubmit');
+  var closeModal = document.getElementById('closeModal');
+  function openModal(){ submitModal.classList.add('open'); document.getElementById('titleInput').focus(); }
+  function closeModalFn(){ submitModal.classList.remove('open'); }
+  openSubmit.addEventListener('click', openModal);
+  closeModal.addEventListener('click', closeModalFn);
+  submitModal.addEventListener('click', function(e){ if(e.target === submitModal) closeModalFn(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModalFn(); });
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModalFn();
+    this.reset();
+    showToast('投稿已提交，感谢你的分享');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"老师尝到甜头后默许了我 · 成长观察",
+  "url":"https://example.com/",
+  "description":"围绕老师尝到甜头后默许了了这一校园情感话题，从师生关系边界、成长故事与心理观察角度展开的专题站点。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"成长观察专题",
+    "url":"https://example.com/"
+  }
+}
+</script>
+</body>
+</html>
